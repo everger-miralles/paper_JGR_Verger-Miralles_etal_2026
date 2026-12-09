@@ -1,0 +1,18 @@
+name: eof-reconstruction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - scikit-learn
+  - xarray
+  - netcdf4
+  - gsw
+  - matplotlib
+  - cartopy
+  - jupyterlab
+  - pip
+  - pip:
+      - cmocean
+      - seabird
